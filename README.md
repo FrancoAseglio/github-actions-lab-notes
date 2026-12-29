@@ -96,9 +96,10 @@ git --version
 ├── NN-<topic>/
 │   └── README.md
 │
-├── quiz/                           # Interactive quiz (open quiz/index.html)
+├── quiz/                           # Interactive quiz (make quiz)
 │
 ├── .gitignore
+├── Makefile                        # shortcuts: `make` lists them
 ├── LICENSE
 └── README.md
 ```
